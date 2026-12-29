@@ -18,10 +18,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="relative">
       <head>
-        <meta
-          name="google-site-verification"
-          content="eMolqWLdZ5fiq131mTpJzMA1I0wPSu484LKPHWmyzLI"
-        />
+        <meta name="google-site-verification" content="Be682UIkDVTbbHuU4pCp-WzS06-iXkTjXHPzQTqGfaQ" />
       </head>
       <body className={clsx(dmSans.className, "antialiased bg-[#EAEEFE]")}>
         {children}
